@@ -22,3 +22,9 @@ docker compose ps
 Образы: rasglmv/museum-visitors:1.0, rasglmv/museum-excursion-bookings:1.0, rasglmv/museum-notify:1.0.
 
 
+## Портфолио
+- Паспорт проекта: portfolio/Pasport_proekta_Galimov.pdf
+- Презентация: portfolio/Prezentatsiya_Galimov.pdf
+- Отчёт со скриншотами: portfolio/Otchet_Galimov.pdf
+
+
